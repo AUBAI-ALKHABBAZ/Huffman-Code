@@ -1,4 +1,3 @@
-[huffman_coding_readme.md](https://github.com/user-attachments/files/32711057/huffman_coding_readme.md)
 # Huffman Coding Compression System
 
 ## 📌 Overview
